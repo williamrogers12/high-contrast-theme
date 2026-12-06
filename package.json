@@ -1,8 +1,8 @@
 {
-  "name": "high-contrast-dark-mode",
+  "name": "high-contrast-dark-mode-2",
   "displayName": "High Contrast Dark Mode",
   "description": "A high contrast, dark-mode theme for VS code",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "author": "William Rogers",
   "publisher": "WilliamRogers",
   "icon": "icon.jpg",
