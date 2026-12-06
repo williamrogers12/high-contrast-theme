@@ -1,6 +1,6 @@
 {
-  "name": "high-contrast-dark-mode",
-  "displayName": "High Contrast Dark Mode",
+  "name": "high-contrast-dark-mode-3",
+  "displayName": "High Contrast Dark Mode v3",
   "description": "A high contrast, dark-mode theme for VS code",
   "version": "0.0.3",
   "author": "William Rogers",
@@ -19,7 +19,7 @@
   "contributes": {
     "themes": [
       {
-        "label": "High Contrast Dark Mode",
+        "label": "High Contrast Dark Mode v3",
         "uiTheme": "hc-black",
         "path": "./themes/High_Contrast-color-theme.json"
       }
