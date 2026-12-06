@@ -1,8 +1,15 @@
 {
-  "name": "high-contrast",
-  "displayName": "High Contrast",
+  "name": "high-contrast-dark-mode",
+  "displayName": "High Contrast Dark Mode",
   "description": "A high contrast, dark-mode theme for VS code",
   "version": "0.0.1",
+  "author": "William Rogers",
+  "publisher": "WilliamRogers",
+  "icon": "icon.jpg",
+  "repository": {
+        "type": "git",
+        "url": "https://github.com/williamrogers12/high-contrast-theme"
+    },
   "engines": {
     "vscode": "^1.146.0"
   },
@@ -12,10 +19,9 @@
   "contributes": {
     "themes": 
       {
-        "label": "High Contrast",
+        "label": "High Contrast Dark Mode",
         "uiTheme": "hc-black",
         "path": "./themes/High_Contrast-color-theme.json"
       }
-    ]
   }
 }
