@@ -1,0 +1,21 @@
+{
+  "name": "high-contrast",
+  "displayName": "High Contrast",
+  "description": "A high contrast, dark-mode theme for VS code",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.146.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": 
+      {
+        "label": "High Contrast",
+        "uiTheme": "hc-black",
+        "path": "./themes/High_Contrast-color-theme.json"
+      }
+    ]
+  }
+}
