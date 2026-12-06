@@ -17,11 +17,12 @@
     "Themes"
   ],
   "contributes": {
-    "themes": 
+    "themes": [
       {
         "label": "High Contrast Dark Mode v2",
         "uiTheme": "hc-black",
         "path": "./themes/High_Contrast-color-theme.json"
       }
+    ]
   }
 }
